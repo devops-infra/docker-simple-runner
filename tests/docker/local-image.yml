@@ -1,0 +1,6 @@
+schemaVersion: 2.0.0
+
+commandTests:
+  - name: Alpine version
+    command: grep
+    args: ['-Fx', 'VERSION_ID={{ALPINE_VERSION}}', /etc/os-release]
