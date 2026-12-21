@@ -4,7 +4,7 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
-      day: wednesday
+      day: tuesday
       time: "05:00"
       timezone: "UTC"
     assignees:
@@ -15,43 +15,3 @@ updates:
       gha-all:
         patterns:
           - "*"
-
-  - package-ecosystem: docker
-    directory: "/"
-    schedule:
-      interval: weekly
-      day: wednesday
-      time: "05:00"
-      timezone: "UTC"
-    assignees:
-      - ChristophShyper
-    labels:
-      - automatic
-    groups:
-      docker-base-images:
-        patterns:
-          - "*"
-
-  - package-ecosystem: pip
-    directory: "/"
-    schedule:
-      interval: weekly
-      day: wednesday
-      time: "05:00"
-      timezone: "UTC"
-    assignees:
-      - ChristophShyper
-    labels:
-      - automatic
-    groups:
-      pip-patch-minor:
-        patterns:
-          - "*"
-        update-types:
-          - minor
-          - patch
-      pip-major:
-        patterns:
-          - "*"
-        update-types:
-          - major
